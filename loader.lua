@@ -1,5 +1,5 @@
 local CONFIG = {
-	URL = "https://raw.githubusercontent.com/alaidebrasil7-glitch/hack/refs/heads/main/NEXUS_MM2_1.0_FINAL.lua?token=GHSAT0AAAAAAEVK5OMRCDVVYIYQTAJT4CFC2ZSIR6Q",
+	URL = "https://raw.githubusercontent.com/alaidebrasil7-glitch/hack/refs/heads/main/NEXUS_MM2_1.0_FINAL.lua?token=GHSAT0AAAAAAEVK5OMQPN4QT45X3YS7W4UI2ZSI2QA",
 	DURACAO = 15,
 	AUTO_ABRIR = 10,
 	TAMANHO = 0.9,
